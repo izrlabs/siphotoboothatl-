@@ -135,7 +135,7 @@ var qs=parts.filter(function(x){return x[1];}).map(function(x){return x[0]+'='+e
 var l=f.elements['booking_link'];if(!l){l=document.createElement('input');l.type='hidden';l.name='booking_link';f.appendChild(l);}
 l.value=location.origin+base+BOOK_PATH+'#'+qs;})();
 f.elements['_subject'].value='Quote #'+num+' | '+(d||'No date yet')+' | '+g('city')+' '+g('zip');
-var send=fetch(SENDER,{method:'POST',body:new URLSearchParams(new FormData(f)),keepalive:true,signal:c?c.signal:undefined}).then(function(r){return r.json();});
+var send=fetch(SENDER,{method:'POST',body:new URLSearchParams(new FormData(f)),signal:c?c.signal:undefined}).then(function(r){return r.json();});
 return Promise.race([send,limit]);
 }).then(function(d2){
 if(d2&&(d2.success===true||d2.success==='true')){done=true;clearTimeout(slow);clearTimeout(stop);location.href='/thank-you/';}else{throw new Error('x');}
