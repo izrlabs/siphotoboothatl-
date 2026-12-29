@@ -11,7 +11,7 @@ Planning an event in Alpharetta? A photo booth is one of the easiest ways to kee
 
 <div class="rose-stats">
 <div class="rose-stat"><b>4</b><span>booth styles to choose from</span></div>
-<div class="rose-stat"><b>$175+</b><span>starting prices, see below</span></div>
+<div class="rose-stat"><b>$399+</b><span>2 hours, starting price</span></div>
 <div class="rose-stat"><b>Unlimited</b><span>instant prints with every booking</span></div>
 <div class="rose-stat"><b>Free</b><span>custom photo template</span></div>
 </div>
@@ -26,23 +26,23 @@ A photo booth gives every guest a reason to step away from the table, and it pro
 
 ### Open-air photo booth
 
-Our most flexible option. There is no enclosure, so groups of two or ten can squeeze into the frame, and it sets up neatly in ballrooms, barns, backyards and patios. Guests get unlimited instant prints and digital copies, and the template can carry your names, date or company logo. Open-air booths start at **$175**.
+Our most flexible option. There is no enclosure, so groups of two or ten can squeeze into the frame, and it sets up neatly in ballrooms, barns, backyards and patios. Guests get unlimited instant prints and digital copies, and the template can carry your names, date or company logo. Open-air booths start at **$399** for 2 hours.
 
 ### 360 video booth
 
-The crowd magnet. Guests stand on a platform while a camera rotates around them, creating slow motion videos that are ready to post in seconds. It is a favorite at quinceañeras, sweet 16 parties, graduations and corporate parties. 360 booths start at **$175**.
+The crowd magnet. Guests stand on a platform while a camera rotates around them, creating slow motion videos that are ready to post in seconds. It is a favorite at quinceañeras, sweet 16 parties, graduations and corporate parties. 360 booths start at **$399** for 2 hours.
 
 ### Glam booth
 
-Built for portraits. Soft studio lighting and flattering framing give guests the look of a mini photo session in classic black and white. It works especially well at weddings, galas and milestone birthdays. Glam booths start at **$200**.
+Built for portraits. Soft studio lighting and flattering framing give guests the look of a mini photo session in classic black and white. It works especially well at weddings, galas and milestone birthdays. Glam booths start at **$449** for 2 hours.
 
 ### Enclosed photo booth
 
-The classic experience with a curtain, privacy and a little bit of mystery. Guests duck in with a friend and come out with a strip they actually want to keep. Enclosed booths start at **$225**.
+The classic experience with a curtain, privacy and a little bit of mystery. Guests duck in with a friend and come out with a strip they actually want to keep. Enclosed booths start at **$499** for 2 hours.
 
 ## What a Alpharetta photo booth rental costs
 
-Prices depend on the booth you choose, the length of your event, the date and how far we travel. The numbers below are our starting prices, and your final quote is always clear and all-in before you book.
+Prices depend on the booth you choose, the length of your event, the date and how far we travel. The numbers below are our 2 hour starting prices, and your final quote is always clear and all-in before you book.
 
 {{PRICING}}
 

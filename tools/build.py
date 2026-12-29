@@ -206,12 +206,12 @@ def post_page(p, posts=()):
 
 
 SNIPPETS = {
-"PRICING": """<table><thead><tr><th>Booth</th><th>Starting price</th><th>Best for</th></tr></thead><tbody>
-<tr><td>Open-air booth</td><td>From $175</td><td>Weddings, parties, corporate events</td></tr>
-<tr><td>360 video booth</td><td>From $175</td><td>Quinceañeras, birthdays, graduations</td></tr>
-<tr><td>Glam booth</td><td>From $200</td><td>Weddings, galas, milestone birthdays</td></tr>
-<tr><td>Enclosed booth</td><td>From $225</td><td>Classic strips, reunions, school events</td></tr></tbody></table>
-<p>Prices are before sales tax. Your final quote depends on the booth, how long you need it, your date and how far we travel, and we send a clear all-in price before you book. Add-ons such as a guest book or an upgraded backdrop can be included with any booking.</p>""",
+"PRICING": """<table><thead><tr><th>Booth</th><th>2 hours, starting at</th><th>Best for</th></tr></thead><tbody>
+<tr><td>Open-air booth</td><td>$399</td><td>Weddings, parties, corporate events</td></tr>
+<tr><td>360 video booth</td><td>$399</td><td>Quinceañeras, birthdays, graduations</td></tr>
+<tr><td>Glam booth</td><td>$449</td><td>Weddings, galas, milestone birthdays</td></tr>
+<tr><td>Enclosed booth</td><td>$499</td><td>Classic strips, reunions, school events</td></tr></tbody></table>
+<p>Your final quote depends on the booth, how long you need it, your date and how far we travel, and we send a clear all-in price before you book. Add-ons such as a guest book or an upgraded backdrop can be included with any booking.</p>""",
 "INCLUDED": """<div class="key"><strong>What is included with every booking</strong><ul>
 <li>Unlimited instant prints</li><li>Delivery, setup and teardown</li><li>A friendly on-site attendant who helps guests all night</li>
 <li>Professional lighting and a modern camera setup</li><li>A fun prop box and a backdrop you choose</li>
@@ -221,7 +221,7 @@ SNIPPETS = {
 <li><strong>Reserve your date.</strong> A deposit holds your date and we confirm the details in writing.</li>
 <li><strong>We handle the rest.</strong> We confirm venue details, arrive early, set up, run the booth and clean up when the night is done.</li></ol>""",
 }
-FAQ_COMMON = """<h3>How much does a photo booth cost in {city}?</h3><p>Starting prices are $175 for open-air and 360 video booths, $200 for the glam booth and $225 for the enclosed booth. Your final price depends on the booth, how long you need it and your date, and we send a clear all-in quote before you commit.</p>
+FAQ_COMMON = """<h3>How much does a photo booth cost in {city}?</h3><p>For 2 hours, starting prices are $399 for open-air and 360 video booths, $449 for the glam booth and $499 for the enclosed booth. Your final price depends on the booth, how long you need it and your date, and we send a clear all-in quote before you commit.</p>
 <h3>How much space does a photo booth need?</h3><p>An open-air booth needs roughly a 10 by 10 foot area and the 360 booth needs a little more room for the platform. We will check your layout with you ahead of time.</p>
 <h3>Can you customize the photo strips?</h3><p>Yes. Every booking includes a custom template with your names, event date, colors or company logo.</p>
 <h3>Do you provide an attendant?</h3><p>Yes. A friendly attendant stays with the booth from start to finish, helps guests and keeps everything running smoothly.</p>

@@ -11,7 +11,7 @@ If you are planning an event in Roswell, a photo booth is one of the easiest way
 
 <div class="rose-stats">
 <div class="rose-stat"><b>4</b><span>booth styles to choose from</span></div>
-<div class="rose-stat"><b>$175+</b><span>starting prices, see below</span></div>
+<div class="rose-stat"><b>$399+</b><span>2 hours, starting price</span></div>
 <div class="rose-stat"><b>Free</b><span>custom photo template</span></div>
 <div class="rose-stat"><b>Unlimited</b><span>instant prints with every booking</span></div>
 </div>
@@ -28,19 +28,19 @@ We bring four booth styles, and each one suits a different kind of Roswell event
 
 ### Open-air photo booth
 
-The open-air booth is our most flexible option. There is no enclosure, so groups of two or ten can squeeze into the frame together, and it sets up neatly in ballrooms, barns, backyards and patios. Guests get prints or digital copies, and the template at the bottom of each strip can be customized with your names, date or company logo. Open-air booths start at **$175**.
+The open-air booth is our most flexible option. There is no enclosure, so groups of two or ten can squeeze into the frame together, and it sets up neatly in ballrooms, barns, backyards and patios. Guests get prints or digital copies, and the template at the bottom of each strip can be customized with your names, date or company logo. Open-air booths start at **$399** for 2 hours.
 
 ### Glam booth
 
-The glam booth is built for portraits. Soft studio lighting and flattering framing give guests the look of a mini photo session, and many couples choose black and white for a timeless result. It works especially well at weddings, galas, bridal showers and milestone birthdays. Glam booths start at **$200**.
+The glam booth is built for portraits. Soft studio lighting and flattering framing give guests the look of a mini photo session, and many couples choose black and white for a timeless result. It works especially well at weddings, galas, bridal showers and milestone birthdays. Glam booths start at **$449** for 2 hours.
 
 ### Enclosed photo booth
 
-If you want the classic feel, with a curtain, privacy and a little bit of mystery, the enclosed booth delivers it. Guests love ducking in with a friend and coming out with a strip they actually want to keep. Enclosed booths start at **$225**.
+If you want the classic feel, with a curtain, privacy and a little bit of mystery, the enclosed booth delivers it. Guests love ducking in with a friend and coming out with a strip they actually want to keep. Enclosed booths start at **$499** for 2 hours.
 
 ### 360 video booth
 
-The 360 video booth is the crowd magnet. Guests stand on a platform while a camera rotates around them, creating slow motion videos that are ready to post in seconds. It is a favorite at quinceañeras, sweet 16 parties, graduations, birthdays and corporate parties. 360 booths start at **$175**.
+The 360 video booth is the crowd magnet. Guests stand on a platform while a camera rotates around them, creating slow motion videos that are ready to post in seconds. It is a favorite at quinceañeras, sweet 16 parties, graduations, birthdays and corporate parties. 360 booths start at **$399** for 2 hours.
 
 <figure>
 <img src="/assets/img/hedge-wall-photo-booth-atlanta.webp" alt="Friends posing at a hedge wall photo booth during a Roswell GA party" loading="lazy">
@@ -49,16 +49,16 @@ The 360 video booth is the crowd magnet. Guests stand on a platform while a came
 
 ## What a Roswell photo booth rental costs
 
-Prices depend on the booth you choose, the length of your event, the date, and how far we travel. The numbers below are our starting prices, and your final quote is always clear and all-in before you book.
+Prices depend on the booth you choose, the length of your event, the date, and how far we travel. The numbers below are our 2 hour starting prices, and your final quote is always clear and all-in before you book.
 
-| Booth | Starting price | Best for |
+| Booth | 2 hours, starting at | Best for |
 |---|---|---|
-| Open-air booth | From $175 | Weddings, parties, corporate events |
-| 360 video booth | From $175 | Quinceañeras, birthdays, graduations |
-| Glam booth | From $200 | Weddings, galas, milestone birthdays |
-| Enclosed booth | From $225 | Classic strips, reunions, school events |
+| Open-air booth | $399 | Weddings, parties, corporate events |
+| 360 video booth | $399 | Quinceañeras, birthdays, graduations |
+| Glam booth | $449 | Weddings, galas, milestone birthdays |
+| Enclosed booth | $499 | Classic strips, reunions, school events |
 
-Prices are before sales tax, and longer events cost more because we staff the booth for the whole time. Any travel to Roswell is quoted up front, so there are no surprises. Every booking includes unlimited instant prints, a friendly attendant and a custom photo template. Add-ons such as a guest book or an upgraded backdrop can be included on request.
+Longer events cost more because we staff the booth for the whole time. Any travel to Roswell is quoted up front, so there are no surprises. Every booking includes unlimited instant prints, a friendly attendant and a custom photo template. Add-ons such as a guest book or an upgraded backdrop can be included on request.
 
 <div class="key">
 <strong>What is included with every booking</strong>
@@ -123,7 +123,7 @@ Yes. We serve Roswell and the surrounding north Fulton area, and any travel is i
 
 ### How much does a photo booth cost in Roswell?
 
-Starting prices are $175 for open-air and 360 video booths, $200 for the glam booth and $225 for the enclosed booth. Your final price depends on the booth, how long you need it and your date, and we send a clear all-in quote before you commit.
+For 2 hours, starting prices are $399 for open-air and 360 video booths, $449 for the glam booth and $499 for the enclosed booth. Your final price depends on the booth, how long you need it and your date, and we send a clear all-in quote before you commit.
 
 ### How much space does a photo booth need?
 

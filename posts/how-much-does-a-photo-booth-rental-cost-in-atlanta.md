@@ -12,7 +12,7 @@ Photo booth prices vary a lot, and two quotes that look different may not includ
 
 Published guides put the national average for a photo booth rental at roughly $400 to $500. Wedding site WeddingWire lists an average of $650, with a typical range of $425 to $1,000, and The Bash shows an average of about $499 for Atlanta. Prices depend on the booth, the length of the rental and the date.
 
-At SI Photo Booth, packages start at $175 for an open-air booth, with enclosed, 360 and glam booths priced separately. [See current prices](/services/).
+At SI Photo Booth, 2 hour packages start at $399 for the open-air and 360 booths, $449 for the glam booth and $499 for the enclosed booth. [See current prices](/services/).
 
 ## What changes the price
 
