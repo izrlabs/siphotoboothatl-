@@ -97,6 +97,8 @@ if(b&&s){for(var i=0;i<s.options.length;i++){if(s.options[i].value===b){s.select
 
 /* Quote form: number the request (1, 2, 3...), send in the background, show a thank-you message */
 (function(){var f=document.querySelector('form.si-form');if(!f)return;
+/* Sends through a Google web app on the SI account; the script is in the SI Google account as "SI quote form" */
+var SENDER='https://script.google.com/macros/s/AKfycbxJ4JsmseaSZc4UlKx2HylfhvxpicHPAoAG33hh2Sg_pGT3zMLKQguapGJL1mWN6ifk/exec';
 var COUNTER='https://abacus.jasoncameron.dev/hit/siphotoboothatl/quotes';
 function fallback(){var n=new Date(),z=function(x){return ('0'+x).slice(-2);};return 'SI-'+z(n.getMonth()+1)+z(n.getDate())+z(n.getHours())+z(n.getMinutes());}
 var note=null;
@@ -121,7 +123,7 @@ return fetch(COUNTER+'?t='+Date.now(),{signal:c.signal,cache:'no-store'}).then(f
 f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('.si-form-btn');b.disabled=true;b.textContent='Sending...';hide();
 var ref='',done=false,c=window.AbortController?new AbortController():null;
 var slow=setTimeout(function(){if(!done)show('Still sending. This can take a minute. In a hurry? Send us your details directly.',ref);},8000);
-var stop,limit=new Promise(function(res,rej){stop=setTimeout(function(){if(c)c.abort();rej(new Error('timeout'));},90000);});
+var stop,limit=new Promise(function(res,rej){stop=setTimeout(function(){if(c)c.abort();rej(new Error('timeout'));},45000);});
 var g=function(n){var el=f.elements[n];return el?el.value.trim():'';};
 var d=g('event_date');if(d){var q=d.split('-');if(q.length===3)d=q[1]+'/'+q[2]+'/'+q[0];}
 nextNumber().then(function(num){
@@ -133,8 +135,7 @@ var qs=parts.filter(function(x){return x[1];}).map(function(x){return x[0]+'='+e
 var l=f.elements['booking_link'];if(!l){l=document.createElement('input');l.type='hidden';l.name='booking_link';f.appendChild(l);}
 l.value=location.origin+base+BOOK_PATH+'#'+qs;})();
 f.elements['_subject'].value='Quote #'+num+' | '+(d||'No date yet')+' | '+g('city')+' '+g('zip');
-var u=f.getAttribute('action').replace('formsubmit.co/','formsubmit.co/ajax/');
-var send=fetch(u,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'},keepalive:true,signal:c?c.signal:undefined}).then(function(r){return r.json();});
+var send=fetch(SENDER,{method:'POST',body:new URLSearchParams(new FormData(f)),keepalive:true,signal:c?c.signal:undefined}).then(function(r){return r.json();});
 return Promise.race([send,limit]);
 }).then(function(d2){
 if(d2&&(d2.success===true||d2.success==='true')){done=true;clearTimeout(slow);clearTimeout(stop);location.href='/thank-you/';}else{throw new Error('x');}
